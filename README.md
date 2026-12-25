@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=180&section=header&text=Ridho%20Akbar&fontSize=42&fontColor=00ffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00ffff&height=180&section=header&text=Ridho%20Akbar&fontSize=42&fontColor=0d1117&animation=fadeIn&fontAlignY=38" width="100%" alt="Header"/>
 
   <!-- Avatar -->
   <img src="https://images.unsplash.com/photo-1519419166318-4f5c601b8e6c?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" width="100%" height="400" style="border-radius:50%; margin-top: -25px; border:10px solid #ffffff; box-shadow:0 0 25px #00ffff; " alt="Avatar"/>
@@ -59,5 +59,5 @@
 
 <!-- Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=120&section=footer&fontColor=00ffff" width="100%" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00ffff&height=120&section=footer&fontColor=0d1117" width="100%" alt="Footer"/>
 </div>
