@@ -1,14 +1,3 @@
-<!-- Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00ffff&height=180&section=header&text=Ridho%20Akbar&fontSize=42&fontColor=0d1117&animation=fadeIn&fontAlignY=38" width="100%" alt="Header"/>
-  
-  <!-- Avatar -->
-  <img src="https://images.unsplash.com/photo-1617600433693-eef3435282a9?q=80&w=1031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" width="100%" height="400" style="border-radius:50%; margin-top: -25px; border:10px solid #ffffff; box-shadow:0 0 25px #00ffff;" alt="Avatar"/>
-
-<br/>
-<br/>
-<br/>
-<br/>
   <!-- Featured Projects -->
   <table>
     <tr>
@@ -44,9 +33,3 @@
       </td>
     </tr>
   </table>
-
-
-<!-- Footer with Social Badges -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00ffff&height=120&section=footer&fontColor=0d1117" width="100%" alt="Footer" />
-</div>
