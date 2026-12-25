@@ -5,6 +5,10 @@
   <!-- Avatar -->
   <img src="https://images.unsplash.com/photo-1617600433693-eef3435282a9?q=80&w=1031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" width="100%" height="400" style="border-radius:50%; margin-top: -25px; border:10px solid #ffffff; box-shadow:0 0 25px #00ffff;" alt="Avatar"/>
 
+<br/>
+<br/>
+<br/>
+<br/>
   <!-- Featured Projects -->
   <table>
     <tr>
@@ -44,17 +48,5 @@
 
 <!-- Footer with Social Badges -->
 <div align="center">
-
-  <!-- Social badges -->
-  <a href="https://linkedin.com/in/ridho-akbar-dev">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ffff" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:ridhoakbar8977@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00ffff" alt="Gmail"/>
-  </a>
-  <a href="https://Ridho-Akbar.my.id">
-    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00ffff" alt="Portfolio"/>
-  </a>
-  
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00ffff&height=120&section=footer&fontColor=0d1117" width="100%" alt="Footer" />
 </div>
