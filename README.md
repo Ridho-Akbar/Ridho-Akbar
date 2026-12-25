@@ -1,6 +1,6 @@
-<!-- Featured Projects -->
+<!-- Project Showcase -->
 <h3 align="center">
-  <img src="https://img.shields.io/badge/🚀_Featured_Projects-0d1117?style=for-the-badge&labelColor=0d1117&logoColor=00ffff" alt="Featured Projects"/>
+  <img src="https://img.shields.io/badge/⭐_Project_Showcase_⭐-0d1117?style=for-the-badge&labelColor=0d1117&logoColor=00ffff" alt="Project-Showcase"/>
 </h3>
 
 <table align="center" border="0" cellspacing="12" cellpadding="0">
