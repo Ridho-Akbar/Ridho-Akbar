@@ -41,10 +41,6 @@
     </tr>
   </table>
 
-  <!-- GitHub Stats & Top Languages -->
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Ridho-Akbar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ffff&icon_color=00ffff&text_color=c9d1d9" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Ridho-Akbar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ffff&text_color=c9d1d9" alt="Top Languages"/>
-</div>
 
 <!-- Footer with Social Badges -->
 <div align="center">
