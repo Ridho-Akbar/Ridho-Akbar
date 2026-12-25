@@ -21,23 +21,4 @@
       <sub><b>CJ Dropshipping Store</b></sub><br/>
       <sub>Ocean-themed storefront with live sandbox shipping and IDR/USD rate.</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Ridho-Akbar">
-        <img src="https://img.shields.io/badge/🤖_Telegram_AI_Bot-Custom_Model-0d1117?style=for-the-badge&logo=telegram&logoColor=00ffff&labelColor=0d1117" alt="Telegram Bot"/>
-      </a>
-      <br/><br/>
-      <sub><b>Telegram AI Agent</b></sub><br/>
-      <sub>AI bot with prompt execution, tool flow, and custom model routing.</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Ridho-Akbar">
-        <img src="https://img.shields.io/badge/📝_Reference_Notes-App-0d1117?style=for-the-badge&logo=notion&logoColor=00ffff&labelColor=0d1117" alt="Notes App"/>
-      </a>
-      <br/><br/>
-      <sub><b>Reference Notes Manager</b></sub><br/>
-      <sub>Personal knowledge hub with tags, live stats, likes, and comments.</sub>
-    </td>
-  </tr>
 </table>
