@@ -7,18 +7,17 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <a href="https://jugon-prompt.vercel.app">
-        <img src="https://img.shields.io/badge/🚀_Jugon-Prompt_Hub-0d1117?style=for-the-badge&&logoColor=00ffff&labelColor=0d1117" alt="Jugon"/>
+        <img src="https://img.shields.io/badge/🚀_Jugon-0d1117?style=for-the-badge&&logoColor=00ffff&labelColor=0d1117" alt="Jugon"/>
       </a>
       <br/><br/>
-      <sub><b>Prompt Reference Hub</b></sub><br/>
-      <sub>AI-assisted prompt library built with Next.js 16, Tailwind 4 & MongoDB.</sub>
+      <sub><b>Prompt Skills Library or Reference</b></sub>
     </td>
     <td align="center" width="50%" valign="top">
       <a href="https://dropsample.vercel.app">
-        <img src="https://img.shields.io/badge/🛒_RidhoShop-CJ_Dropshipping-0d1117?style=for-the-badge&&logoColor=00ffff&labelColor=0d1117" alt="RidhoShop"/>
+        <img src="https://img.shields.io/badge/🛒_Dropsample-0d1117?style=for-the-badge&&logoColor=00ffff&labelColor=0d1117" alt="Dropsample"/>
       </a>
       <br/><br/>
-      <sub><b>CJ Dropshipping Store</b></sub><br/>
-      <sub>Ocean-themed storefront with live sandbox shipping and IDR/USD rate.</sub>
+      <sub><b>Sample Dropshipping Store</b></sub><br/>
+      <sub>Connect with CJ Dropshipping.</sub>
     </td>
 </table>
